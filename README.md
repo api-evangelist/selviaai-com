@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Selvia AI is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://selviaai.com/
+Selvia AI provides a real‑time conversational AI avatar platform for businesses, enabling live, two‑way voice interactions with digital humans that remember returning users. The service offers flexible pricing per minute, with plans starting as low as $0.015, and supports integration via a REST API at https://talk.selviaai.com/v1. Documentation, pricing, and a sign‑up portal are publicly available.
+
+**Areas:** AI Avatar · Customer Service · Sales · Digital Human · Real-time Conversation · Multi-language · API
+
+## Selvia AI on APIs.io
+
+Everything profiled for Selvia AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/selviaai-com/](https://apis.io/providers/selviaai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Selvia AI API](https://apis.io/apis/selviaai-com/selvia-ai-api/) — Real‑time conversational AI avatar platform API.
+- [Selvia AI API V1 API](https://apis.io/apis/selviaai-com/selvia-ai-api-v1-api/) — Live, realistic 3D avatars for your product. One key lets your code, or your AI agent,
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentResponse](https://apis.io/schemas/selviaai-com/selviaai-com-agent-response/)
+- [AgentUpdateRequest](https://apis.io/schemas/selviaai-com/selviaai-com-agent-update-request/)
+- [EmbedConfigUpdate](https://apis.io/schemas/selviaai-com/selviaai-com-embed-config-update/)
+- [OpenPagesIn](https://apis.io/schemas/selviaai-com/selviaai-com-open-pages-in/)
+- [SessionCreate](https://apis.io/schemas/selviaai-com/selviaai-com-session-create/)
+- [ToolIn](https://apis.io/schemas/selviaai-com/selviaai-com-tool-in/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Selviaai Com Context](https://apis.io/jsonld/selviaai-com/selviaai-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Selvia AI API Rules](https://apis.io/rules/selviaai-com/selviaai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Selvia AI Authentication](https://apis.io/security/selviaai-com/selviaai-com-authentication/)
+- [Selvia AI Domain Security](https://apis.io/security/selviaai-com/selviaai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Selvia AI Plans Pricing](https://apis.io/plans/selviaai-com/selviaai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://selviaai.com/)
+- [Documentation](https://selviaai.com/docs)
+- [Getting started](https://selviaai.com/docs/api/quickstart)
+- [API reference](https://talk.selviaai.com/v1/docs)
+- [Pricing](https://selviaai.com/pricing)
+- [Terms of service](https://selviaai.com/terms)
+- [Privacy policy](https://selviaai.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.5** — developing · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 60.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 39.5 |
+| Access clarity | 48.5 |
+
+**Agent readiness 35.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.7** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/selviaai-com/](https://apis.io/providers/selviaai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Selvia AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/selviaai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
